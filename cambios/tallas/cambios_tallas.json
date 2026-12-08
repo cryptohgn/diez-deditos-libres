@@ -1,0 +1,2557 @@
+[
+ {
+  "h": "ink-blue-mary-jane",
+  "meta": [],
+  "real": [
+   "20",
+   "21",
+   "22",
+   "23",
+   "24"
+  ],
+  "stock": [
+   "20"
+  ],
+  "falta": [
+   "20",
+   "21",
+   "22",
+   "23",
+   "24"
+  ],
+  "sobra": [],
+  "nonnum": []
+ },
+ {
+  "h": "clasica-verano-oceano",
+  "meta": [],
+  "real": [
+   "26",
+   "27",
+   "28",
+   "29",
+   "30",
+   "31",
+   "32",
+   "33"
+  ],
+  "stock": [
+   "32"
+  ],
+  "falta": [
+   "26",
+   "27",
+   "28",
+   "29",
+   "30",
+   "31",
+   "32",
+   "33"
+  ],
+  "sobra": [],
+  "nonnum": []
+ },
+ {
+  "h": "moxi-baby-crema",
+  "meta": [],
+  "real": [
+   "19",
+   "20",
+   "21",
+   "22"
+  ],
+  "stock": [
+   "22"
+  ],
+  "falta": [
+   "19",
+   "20",
+   "21",
+   "22"
+  ],
+  "sobra": [],
+  "nonnum": []
+ },
+ {
+  "h": "copy-of-moxi-amarillo",
+  "meta": [],
+  "real": [
+   "23",
+   "24",
+   "25",
+   "26",
+   "27"
+  ],
+  "stock": [
+   "23",
+   "24"
+  ],
+  "falta": [
+   "23",
+   "24",
+   "25",
+   "26",
+   "27"
+  ],
+  "sobra": [],
+  "nonnum": []
+ },
+ {
+  "h": "kiko-microperforat-rosa-sandalia-respetuosa-cuddle-shoes",
+  "meta": [],
+  "real": [
+   "19",
+   "20",
+   "21",
+   "22",
+   "23"
+  ],
+  "stock": [
+   "23"
+  ],
+  "falta": [
+   "19",
+   "20",
+   "21",
+   "22",
+   "23"
+  ],
+  "sobra": [],
+  "nonnum": []
+ },
+ {
+  "h": "kiko-microperforat-marron-sandalia-respetuosa-cuddle-shoes",
+  "meta": [],
+  "real": [
+   "22",
+   "23",
+   "24",
+   "25"
+  ],
+  "stock": [
+   "25"
+  ],
+  "falta": [
+   "22",
+   "23",
+   "24",
+   "25"
+  ],
+  "sobra": [],
+  "nonnum": []
+ },
+ {
+  "h": "vivid-crocodile-sandalia-respetuosa-cuddle-shoes",
+  "meta": [],
+  "real": [
+   "19",
+   "20",
+   "21",
+   "22",
+   "23",
+   "24",
+   "25"
+  ],
+  "stock": [
+   "23"
+  ],
+  "falta": [
+   "19",
+   "20",
+   "21",
+   "22",
+   "23",
+   "24",
+   "25"
+  ],
+  "sobra": [],
+  "nonnum": []
+ },
+ {
+  "h": "vivid-turtledove-sandalia-respetuosa-cuddle-shoes",
+  "meta": [],
+  "real": [
+   "19",
+   "20",
+   "21",
+   "22",
+   "23"
+  ],
+  "stock": [
+   "22"
+  ],
+  "falta": [
+   "19",
+   "20",
+   "21",
+   "22",
+   "23"
+  ],
+  "sobra": [],
+  "nonnum": []
+ },
+ {
+  "h": "vivid-unicorns-sandalia-respetuosa-cuddle-shoes",
+  "meta": [],
+  "real": [
+   "19",
+   "20",
+   "21",
+   "22",
+   "23"
+  ],
+  "stock": [
+   "20",
+   "22"
+  ],
+  "falta": [
+   "19",
+   "20",
+   "21",
+   "22",
+   "23"
+  ],
+  "sobra": [],
+  "nonnum": []
+ },
+ {
+  "h": "beda-deportivas-respetuosas-textil-pink-shine",
+  "meta": [
+   "26",
+   "27",
+   "28",
+   "29",
+   "30",
+   "31",
+   "32"
+  ],
+  "real": [
+   "24",
+   "25",
+   "26",
+   "27",
+   "28",
+   "29",
+   "30",
+   "31",
+   "32"
+  ],
+  "stock": [
+   "25",
+   "28",
+   "29",
+   "31",
+   "32"
+  ],
+  "falta": [
+   "24",
+   "25"
+  ],
+  "sobra": [],
+  "nonnum": []
+ },
+ {
+  "h": "trixie-calcetines-respetuosos-pack-2-mrs-elephant",
+  "meta": [],
+  "real": [
+   "16",
+   "19",
+   "22",
+   "25"
+  ],
+  "stock": [
+   "16"
+  ],
+  "falta": [
+   "16",
+   "19",
+   "22",
+   "25"
+  ],
+  "sobra": [],
+  "nonnum": []
+ },
+ {
+  "h": "trixie-minimedia-respetuosa-mrs-elephant",
+  "meta": [],
+  "real": [
+   "16",
+   "19",
+   "22",
+   "25"
+  ],
+  "stock": [
+   "16",
+   "19",
+   "22"
+  ],
+  "falta": [
+   "16",
+   "19",
+   "22",
+   "25"
+  ],
+  "sobra": [],
+  "nonnum": []
+ },
+ {
+  "h": "oma-king-zapatillas-de-gimnasia-barefoot",
+  "meta": [],
+  "real": [
+   "25",
+   "26",
+   "27",
+   "28",
+   "29",
+   "30",
+   "31",
+   "32",
+   "33",
+   "34",
+   "35",
+   "36",
+   "37",
+   "38",
+   "39"
+  ],
+  "stock": [
+   "25",
+   "26",
+   "28",
+   "33"
+  ],
+  "falta": [
+   "25",
+   "26",
+   "27",
+   "28",
+   "29",
+   "30",
+   "31",
+   "32",
+   "33",
+   "34",
+   "35",
+   "36",
+   "37",
+   "38",
+   "39"
+  ],
+  "sobra": [],
+  "nonnum": []
+ },
+ {
+  "h": "trixie-calcetines-tobilleros-respetuosos-pack-2-mrs-rabbit",
+  "meta": [],
+  "real": [
+   "22",
+   "25"
+  ],
+  "stock": [
+   "25"
+  ],
+  "falta": [
+   "22",
+   "25"
+  ],
+  "sobra": [],
+  "nonnum": []
+ },
+ {
+  "h": "froddo-canvas-barefoot-azul-1",
+  "meta": [],
+  "real": [
+   "23",
+   "24",
+   "25",
+   "26",
+   "27",
+   "28",
+   "29",
+   "30"
+  ],
+  "stock": [
+   "24",
+   "29"
+  ],
+  "falta": [
+   "23",
+   "24",
+   "25",
+   "26",
+   "27",
+   "28",
+   "29",
+   "30"
+  ],
+  "sobra": [],
+  "nonnum": []
+ },
+ {
+  "h": "froddo-lonas-barefoot-veganas-rosa",
+  "meta": [],
+  "real": [
+   "23",
+   "24",
+   "25",
+   "26",
+   "27",
+   "28",
+   "29",
+   "30"
+  ],
+  "stock": [
+   "25",
+   "28",
+   "30"
+  ],
+  "falta": [
+   "23",
+   "24",
+   "25",
+   "26",
+   "27",
+   "28",
+   "29",
+   "30"
+  ],
+  "sobra": [],
+  "nonnum": []
+ },
+ {
+  "h": "froddo-lonas-barefoot-veganas-adulto-amarillo",
+  "meta": [],
+  "real": [
+   "36",
+   "37",
+   "38",
+   "39",
+   "40"
+  ],
+  "stock": [
+   "36"
+  ],
+  "falta": [
+   "36",
+   "37",
+   "38",
+   "39",
+   "40"
+  ],
+  "sobra": [],
+  "nonnum": []
+ },
+ {
+  "h": "easy-peasy-calzado-respetuoso-bebes-blublu",
+  "meta": [],
+  "real": [
+   "18",
+   "20",
+   "22"
+  ],
+  "stock": [
+   "18",
+   "22"
+  ],
+  "falta": [
+   "18",
+   "20",
+   "22"
+  ],
+  "sobra": [],
+  "nonnum": []
+ },
+ {
+  "h": "piruflex-sandalias-respetuosas-microfibra",
+  "meta": [],
+  "real": [
+   "21",
+   "22",
+   "23",
+   "24",
+   "25",
+   "26",
+   "27",
+   "28",
+   "29"
+  ],
+  "stock": [
+   "23"
+  ],
+  "falta": [
+   "21",
+   "22",
+   "23",
+   "24",
+   "25",
+   "26",
+   "27",
+   "28",
+   "29"
+  ],
+  "sobra": [],
+  "nonnum": []
+ },
+ {
+  "h": "piruflex-sandalias-respetuosas-piel-madison",
+  "meta": [],
+  "real": [
+   "20",
+   "21",
+   "22",
+   "23"
+  ],
+  "stock": [
+   "21"
+  ],
+  "falta": [
+   "20",
+   "21",
+   "22",
+   "23"
+  ],
+  "sobra": [],
+  "nonnum": []
+ },
+ {
+  "h": "igor-cangrejera-respetuosa-nemo",
+  "meta": [],
+  "real": [
+   "20",
+   "21",
+   "22",
+   "23",
+   "24",
+   "25",
+   "26",
+   "27",
+   "28",
+   "29",
+   "30",
+   "31",
+   "32"
+  ],
+  "stock": [
+   "23",
+   "32"
+  ],
+  "falta": [
+   "20",
+   "21",
+   "22",
+   "23",
+   "24",
+   "25",
+   "26",
+   "27",
+   "28",
+   "29",
+   "30",
+   "31",
+   "32"
+  ],
+  "sobra": [],
+  "nonnum": []
+ },
+ {
+  "h": "froddo-sandalia-barefoot-velcro",
+  "meta": [],
+  "real": [
+   "27",
+   "28",
+   "29",
+   "30",
+   "31",
+   "32"
+  ],
+  "stock": [
+   "27",
+   "28",
+   "30",
+   "32"
+  ],
+  "falta": [
+   "27",
+   "28",
+   "29",
+   "30",
+   "31",
+   "32"
+  ],
+  "sobra": [],
+  "nonnum": []
+ },
+ {
+  "h": "timmo-sandalia-respetuosa-airy-open-rainbow",
+  "meta": [],
+  "real": [
+   "21",
+   "22",
+   "23",
+   "24",
+   "25"
+  ],
+  "stock": [
+   "21",
+   "22",
+   "24"
+  ],
+  "falta": [
+   "21",
+   "22",
+   "23",
+   "24",
+   "25"
+  ],
+  "sobra": [],
+  "nonnum": []
+ },
+ {
+  "h": "timmo-sandalia-respetuosa-airy-blue-cocktail",
+  "meta": [],
+  "real": [
+   "21",
+   "22",
+   "23",
+   "24",
+   "25",
+   "26",
+   "29"
+  ],
+  "stock": [
+   "26",
+   "29"
+  ],
+  "falta": [
+   "21",
+   "22",
+   "23",
+   "24",
+   "25",
+   "26",
+   "29"
+  ],
+  "sobra": [],
+  "nonnum": []
+ },
+ {
+  "h": "blanditos-by-crio-s-sandalia-respetuosa-saona",
+  "meta": [],
+  "real": [
+   "26",
+   "27",
+   "28",
+   "29",
+   "30",
+   "31",
+   "32",
+   "33",
+   "34",
+   "35",
+   "36"
+  ],
+  "stock": [
+   "29"
+  ],
+  "falta": [
+   "26",
+   "27",
+   "28",
+   "29",
+   "30",
+   "31",
+   "32",
+   "33",
+   "34",
+   "35",
+   "36"
+  ],
+  "sobra": [],
+  "nonnum": []
+ },
+ {
+  "h": "blanditos-by-crio-s-deportiva-barefoot-londres-blanco-1",
+  "meta": [],
+  "real": [
+   "19",
+   "20",
+   "21",
+   "22",
+   "23",
+   "24",
+   "25",
+   "26"
+  ],
+  "stock": [
+   "19",
+   "20",
+   "21",
+   "22",
+   "23",
+   "24",
+   "25",
+   "26"
+  ],
+  "falta": [
+   "19",
+   "20",
+   "21",
+   "22",
+   "23",
+   "24",
+   "25",
+   "26"
+  ],
+  "sobra": [],
+  "nonnum": []
+ },
+ {
+  "h": "baby-lobitos-zapatilla-barefoot-twister",
+  "meta": [
+   "21",
+   "22",
+   "23",
+   "24",
+   "25",
+   "26",
+   "27",
+   "28",
+   "29",
+   "30",
+   "31"
+  ],
+  "real": [
+   "21",
+   "22",
+   "23",
+   "24",
+   "25",
+   "26",
+   "27",
+   "28",
+   "29",
+   "30"
+  ],
+  "stock": [
+   "27",
+   "29"
+  ],
+  "falta": [],
+  "sobra": [
+   "31"
+  ],
+  "nonnum": []
+ },
+ {
+  "h": "froddo-botas-barefoot-piel-repelente-agua-burdeos",
+  "meta": [],
+  "real": [
+   "26",
+   "27",
+   "28",
+   "29",
+   "30"
+  ],
+  "stock": [
+   "26",
+   "27"
+  ],
+  "falta": [
+   "26",
+   "27",
+   "28",
+   "29",
+   "30"
+  ],
+  "sobra": [],
+  "nonnum": []
+ },
+ {
+  "h": "flexinens-deportiva-respetuosa-blanco-salvaje-9000",
+  "meta": [
+   "24",
+   "25",
+   "26",
+   "27",
+   "28",
+   "29"
+  ],
+  "real": [
+   "21",
+   "24",
+   "25",
+   "26",
+   "27",
+   "28",
+   "29",
+   "30",
+   "31",
+   "32",
+   "33",
+   "34"
+  ],
+  "stock": [
+   "24",
+   "25",
+   "26",
+   "28",
+   "31",
+   "32",
+   "33",
+   "34"
+  ],
+  "falta": [
+   "21",
+   "30",
+   "31",
+   "32",
+   "33",
+   "34"
+  ],
+  "sobra": [],
+  "nonnum": []
+ },
+ {
+  "h": "blanditos-by-crio-s-deportiva-barefoot-londres-copia",
+  "meta": [],
+  "real": [
+   "21",
+   "22",
+   "23",
+   "24",
+   "25",
+   "26"
+  ],
+  "stock": [
+   "21"
+  ],
+  "falta": [
+   "21",
+   "22",
+   "23",
+   "24",
+   "25",
+   "26"
+  ],
+  "sobra": [],
+  "nonnum": []
+ },
+ {
+  "h": "flexinens-bota-barefoot-piel-negro-9085r",
+  "meta": [],
+  "real": [
+   "27",
+   "28",
+   "29",
+   "30",
+   "31"
+  ],
+  "stock": [
+   "27"
+  ],
+  "falta": [
+   "27",
+   "28",
+   "29",
+   "30",
+   "31"
+  ],
+  "sobra": [],
+  "nonnum": []
+ },
+ {
+  "h": "bar3foot-bota-hidrofuba-barefoot-elf-utah",
+  "meta": [],
+  "real": [
+   "26",
+   "27",
+   "28",
+   "29",
+   "30",
+   "31",
+   "32"
+  ],
+  "stock": [
+   "26",
+   "27",
+   "29"
+  ],
+  "falta": [
+   "26",
+   "27",
+   "28",
+   "29",
+   "30",
+   "31",
+   "32"
+  ],
+  "sobra": [],
+  "nonnum": []
+ },
+ {
+  "h": "baby-lobitos-zapatilla-respetuosa-adulto-mapis-noche",
+  "meta": [],
+  "real": [
+   "37",
+   "38",
+   "39",
+   "40",
+   "41",
+   "42",
+   "43",
+   "44"
+  ],
+  "stock": [
+   "39",
+   "42",
+   "43"
+  ],
+  "falta": [
+   "37",
+   "38",
+   "39",
+   "40",
+   "41",
+   "42",
+   "43",
+   "44"
+  ],
+  "sobra": [],
+  "nonnum": []
+ },
+ {
+  "h": "blanditos-by-crio-s-botines-piel-y-serraje-alaska-duero",
+  "meta": [],
+  "real": [
+   "26",
+   "27",
+   "28",
+   "29",
+   "30",
+   "31"
+  ],
+  "stock": [
+   "29"
+  ],
+  "falta": [
+   "26",
+   "27",
+   "28",
+   "29",
+   "30",
+   "31"
+  ],
+  "sobra": [],
+  "nonnum": []
+ },
+ {
+  "h": "blanditos-by-crio-s-botines-piel-serraje-y-textil-berna-arena",
+  "meta": [],
+  "real": [
+   "26",
+   "27",
+   "28",
+   "29",
+   "30",
+   "31",
+   "32",
+   "33",
+   "34"
+  ],
+  "stock": [
+   "26",
+   "30",
+   "33"
+  ],
+  "falta": [
+   "26",
+   "27",
+   "28",
+   "29",
+   "30",
+   "31",
+   "32",
+   "33",
+   "34"
+  ],
+  "sobra": [],
+  "nonnum": []
+ },
+ {
+  "h": "blanditos-by-crio-s-botines-piel-serraje-y-textil-berna-arena-1",
+  "meta": [],
+  "real": [
+   "21",
+   "22",
+   "23",
+   "24",
+   "25"
+  ],
+  "stock": [
+   "21"
+  ],
+  "falta": [
+   "21",
+   "22",
+   "23",
+   "24",
+   "25"
+  ],
+  "sobra": [],
+  "nonnum": []
+ },
+ {
+  "h": "blanditos-by-crio-s-botines-piel-serraje-y-textil-lion-arena",
+  "meta": [],
+  "real": [
+   "35",
+   "36",
+   "37",
+   "38",
+   "40"
+  ],
+  "stock": [
+   "35"
+  ],
+  "falta": [
+   "35",
+   "36",
+   "37",
+   "38",
+   "40"
+  ],
+  "sobra": [],
+  "nonnum": []
+ },
+ {
+  "h": "blanditos-by-crio-s-zapatilla-barefoot-marea-verde",
+  "meta": [],
+  "real": [
+   "26",
+   "27",
+   "28",
+   "29",
+   "30",
+   "31",
+   "32"
+  ],
+  "stock": [
+   "28",
+   "30",
+   "31",
+   "32"
+  ],
+  "falta": [
+   "26",
+   "27",
+   "28",
+   "29",
+   "30",
+   "31",
+   "32"
+  ],
+  "sobra": [],
+  "nonnum": []
+ },
+ {
+  "h": "baby-lobitos-lobitos-barefoot-sandia",
+  "meta": [],
+  "real": [
+   "18",
+   "20",
+   "22"
+  ],
+  "stock": [
+   "18",
+   "22"
+  ],
+  "falta": [
+   "18",
+   "20",
+   "22"
+  ],
+  "sobra": [],
+  "nonnum": []
+ },
+ {
+  "h": "baby-lobitos-lobitos-barefoot-plumas",
+  "meta": [],
+  "real": [
+   "18",
+   "20",
+   "22"
+  ],
+  "stock": [
+   "18",
+   "20",
+   "22"
+  ],
+  "falta": [
+   "18",
+   "20",
+   "22"
+  ],
+  "sobra": [],
+  "nonnum": []
+ },
+ {
+  "h": "baby-lobitos-lobitos-barefoot-plumas-1",
+  "meta": [],
+  "real": [
+   "20",
+   "22"
+  ],
+  "stock": [
+   "20"
+  ],
+  "falta": [
+   "20",
+   "22"
+  ],
+  "sobra": [],
+  "nonnum": []
+ },
+ {
+  "h": "baby-lobitos-lobitos-barefoot-arcoiris",
+  "meta": [],
+  "real": [
+   "20",
+   "22"
+  ],
+  "stock": [
+   "20",
+   "22"
+  ],
+  "falta": [
+   "20",
+   "22"
+  ],
+  "sobra": [],
+  "nonnum": []
+ },
+ {
+  "h": "flexinens-zapatillas-lona-barefoot-seaqual-9110",
+  "meta": [],
+  "real": [
+   "25",
+   "26",
+   "27",
+   "28",
+   "29",
+   "30",
+   "31",
+   "32",
+   "33",
+   "34"
+  ],
+  "stock": [
+   "25",
+   "28",
+   "29",
+   "30",
+   "31",
+   "33",
+   "34"
+  ],
+  "falta": [
+   "25",
+   "26",
+   "27",
+   "28",
+   "29",
+   "30",
+   "31",
+   "32",
+   "33",
+   "34"
+  ],
+  "sobra": [],
+  "nonnum": []
+ },
+ {
+  "h": "coqueflex-zapatilla-barefoot-carrera-aguamarina-15513",
+  "meta": [
+   "26",
+   "27",
+   "28",
+   "29",
+   "30",
+   "31"
+  ],
+  "real": [
+   "25",
+   "26",
+   "27",
+   "28",
+   "29"
+  ],
+  "stock": [
+   "26",
+   "28",
+   "29"
+  ],
+  "falta": [
+   "25"
+  ],
+  "sobra": [
+   "30",
+   "31"
+  ],
+  "nonnum": []
+ },
+ {
+  "h": "beda-lonas-barefoot-monstruos",
+  "meta": [
+   "26",
+   "27",
+   "28",
+   "29",
+   "30",
+   "31",
+   "32"
+  ],
+  "real": [
+   "27",
+   "28",
+   "29",
+   "30",
+   "31",
+   "32",
+   "33"
+  ],
+  "stock": [
+   "28",
+   "29",
+   "30",
+   "31",
+   "32",
+   "33"
+  ],
+  "falta": [
+   "33"
+  ],
+  "sobra": [
+   "26"
+  ],
+  "nonnum": []
+ },
+ {
+  "h": "beda-lonetas-barefoot-estrellas",
+  "meta": [
+   "26",
+   "27",
+   "28",
+   "29",
+   "30",
+   "31",
+   "32"
+  ],
+  "real": [
+   "27",
+   "28",
+   "29",
+   "30",
+   "31",
+   "32",
+   "33"
+  ],
+  "stock": [
+   "28",
+   "29",
+   "31"
+  ],
+  "falta": [
+   "33"
+  ],
+  "sobra": [
+   "26"
+  ],
+  "nonnum": []
+ },
+ {
+  "h": "blanditos-by-crio-s-lonetas-barefoot-coco-rojo",
+  "meta": [],
+  "real": [
+   "24",
+   "25",
+   "26",
+   "27",
+   "28",
+   "29"
+  ],
+  "stock": [
+   "28",
+   "29"
+  ],
+  "falta": [
+   "24",
+   "25",
+   "26",
+   "27",
+   "28",
+   "29"
+  ],
+  "sobra": [],
+  "nonnum": []
+ },
+ {
+  "h": "froddo-zapatillas-barefoot-light-amarillo",
+  "meta": [
+   "26",
+   "27",
+   "28",
+   "29",
+   "30"
+  ],
+  "real": [
+   "26",
+   "27",
+   "28",
+   "29",
+   "30",
+   "31",
+   "32",
+   "33",
+   "34"
+  ],
+  "stock": [
+   "26",
+   "33",
+   "34"
+  ],
+  "falta": [
+   "31",
+   "32",
+   "33",
+   "34"
+  ],
+  "sobra": [],
+  "nonnum": []
+ },
+ {
+  "h": "froddo-lonas-barefoot-veganas-piratas",
+  "meta": [
+   "27",
+   "28",
+   "29",
+   "30",
+   "31",
+   "32"
+  ],
+  "real": [
+   "27",
+   "28",
+   "29",
+   "30",
+   "31",
+   "32",
+   "33"
+  ],
+  "stock": [
+   "32",
+   "33"
+  ],
+  "falta": [
+   "33"
+  ],
+  "sobra": [],
+  "nonnum": []
+ },
+ {
+  "h": "coqueflex-sandalia-respetuosa-microfibra-verea-blanco",
+  "meta": [],
+  "real": [
+   "26",
+   "27",
+   "28",
+   "29",
+   "30",
+   "31"
+  ],
+  "stock": [
+   "29"
+  ],
+  "falta": [
+   "26",
+   "27",
+   "28",
+   "29",
+   "30",
+   "31"
+  ],
+  "sobra": [],
+  "nonnum": []
+ },
+ {
+  "h": "coqueflex-sandalia-barefoot-microfibra-15520-combi-aguamarina",
+  "meta": [],
+  "real": [
+   "26",
+   "27",
+   "28",
+   "29",
+   "30",
+   "31"
+  ],
+  "stock": [
+   "26",
+   "29",
+   "30"
+  ],
+  "falta": [
+   "26",
+   "27",
+   "28",
+   "29",
+   "30",
+   "31"
+  ],
+  "sobra": [],
+  "nonnum": []
+ },
+ {
+  "h": "coqueflex-sandalia-barefoot-lona-15517-laguna",
+  "meta": [],
+  "real": [
+   "26",
+   "27",
+   "28",
+   "29",
+   "30",
+   "31"
+  ],
+  "stock": [
+   "28",
+   "29",
+   "30"
+  ],
+  "falta": [
+   "26",
+   "27",
+   "28",
+   "29",
+   "30",
+   "31"
+  ],
+  "sobra": [],
+  "nonnum": []
+ },
+ {
+  "h": "flexinens-sandalias-barefoot-piel-azul",
+  "meta": [],
+  "real": [
+   "27",
+   "28",
+   "29",
+   "30",
+   "31",
+   "32",
+   "33",
+   "34"
+  ],
+  "stock": [
+   "27",
+   "28",
+   "29",
+   "30",
+   "32",
+   "34"
+  ],
+  "falta": [
+   "27",
+   "28",
+   "29",
+   "30",
+   "31",
+   "32",
+   "33",
+   "34"
+  ],
+  "sobra": [],
+  "nonnum": []
+ },
+ {
+  "h": "flexinens-sandalias-barefoot-9035-piel-lavanda-mostaza",
+  "meta": [],
+  "real": [
+   "27",
+   "28",
+   "29",
+   "30",
+   "31",
+   "32",
+   "33",
+   "34"
+  ],
+  "stock": [
+   "28",
+   "29",
+   "30",
+   "33"
+  ],
+  "falta": [
+   "27",
+   "28",
+   "29",
+   "30",
+   "31",
+   "32",
+   "33",
+   "34"
+  ],
+  "sobra": [],
+  "nonnum": []
+ },
+ {
+  "h": "froddo-sandalia-barefoot-d-velcro-copia",
+  "meta": [],
+  "real": [
+   "27",
+   "28",
+   "29",
+   "30",
+   "31",
+   "32",
+   "33",
+   "34"
+  ],
+  "stock": [
+   "27",
+   "29",
+   "30",
+   "32",
+   "34"
+  ],
+  "falta": [
+   "27",
+   "28",
+   "29",
+   "30",
+   "31",
+   "32",
+   "33",
+   "34"
+  ],
+  "sobra": [],
+  "nonnum": []
+ },
+ {
+  "h": "magical-shoes-sandalia-respetuosa-coco-azul-copia",
+  "meta": [],
+  "real": [
+   "22",
+   "23",
+   "24",
+   "25",
+   "26",
+   "27",
+   "28"
+  ],
+  "stock": [
+   "22",
+   "23",
+   "24",
+   "25",
+   "26",
+   "27",
+   "28"
+  ],
+  "falta": [
+   "22",
+   "23",
+   "24",
+   "25",
+   "26",
+   "27",
+   "28"
+  ],
+  "sobra": [],
+  "nonnum": []
+ },
+ {
+  "h": "magical-shoes-mercedita-respetuosa-gloria-blanco",
+  "meta": [],
+  "real": [
+   "21",
+   "22",
+   "23",
+   "24",
+   "25",
+   "26"
+  ],
+  "stock": [
+   "22",
+   "23",
+   "24",
+   "25",
+   "26"
+  ],
+  "falta": [
+   "21",
+   "22",
+   "23",
+   "24",
+   "25",
+   "26"
+  ],
+  "sobra": [],
+  "nonnum": []
+ },
+ {
+  "h": "flexinens-sandalias-barefoot-70160-colores",
+  "meta": [],
+  "real": [
+   "31",
+   "32",
+   "33",
+   "34",
+   "35"
+  ],
+  "stock": [
+   "34"
+  ],
+  "falta": [
+   "31",
+   "32",
+   "33",
+   "34",
+   "35"
+  ],
+  "sobra": [],
+  "nonnum": []
+ },
+ {
+  "h": "flexinens-sandalias-respetuosas-5759-pr-piel-teja",
+  "meta": [],
+  "real": [
+   "31",
+   "32",
+   "33",
+   "34",
+   "35"
+  ],
+  "stock": [
+   "31",
+   "32",
+   "34"
+  ],
+  "falta": [
+   "31",
+   "32",
+   "33",
+   "34",
+   "35"
+  ],
+  "sobra": [],
+  "nonnum": []
+ },
+ {
+  "h": "snugi-slippers-respetuosos-infantil",
+  "meta": [
+   "21"
+  ],
+  "real": [
+   "21",
+   "22",
+   "25",
+   "34",
+   "35",
+   "36"
+  ],
+  "stock": [
+   "21",
+   "22",
+   "25"
+  ],
+  "falta": [
+   "22",
+   "25",
+   "34",
+   "35",
+   "36"
+  ],
+  "sobra": [],
+  "nonnum": [
+   "Boston Terier / 23-24",
+   "Boston Terier / 26-27",
+   "Boston Terier / 28-29",
+   "Boston Terier / 30-31",
+   "Florals / 23-24",
+   "Florals / 26-27",
+   "Florals / 28-29",
+   "Florals / 30-31",
+   "Florals / 32-33",
+   "Shadow Bats / 23-24",
+   "Shadow Bats / 26-27",
+   "Shadow Bats / 28-29",
+   "Shadow Bats / 30-31",
+   "Shadow Bats / 32-33",
+   "Unicorn / 23-24",
+   "Unicorn / 26-27",
+   "Unicorn / 28-29",
+   "Unicorn / 30-31",
+   "Unicorn / 32-33"
+  ]
+ },
+ {
+  "h": "snugi-slippers-respetuosos-adulto",
+  "meta": [
+   "21"
+  ],
+  "real": [
+   "37",
+   "38",
+   "39",
+   "40",
+   "41",
+   "42",
+   "43",
+   "44"
+  ],
+  "stock": [
+   "38",
+   "40",
+   "41",
+   "43",
+   "44"
+  ],
+  "falta": [
+   "37",
+   "38",
+   "39",
+   "40",
+   "41",
+   "42",
+   "43",
+   "44"
+  ],
+  "sobra": [
+   "21"
+  ],
+  "nonnum": []
+ },
+ {
+  "h": "snugi-escarpines-respetuosos-adulto-coral",
+  "meta": [],
+  "real": [
+   "35",
+   "36",
+   "37",
+   "38"
+  ],
+  "stock": [
+   "35"
+  ],
+  "falta": [
+   "35",
+   "36",
+   "37",
+   "38"
+  ],
+  "sobra": [],
+  "nonnum": []
+ },
+ {
+  "h": "blanditos-by-crio-s-zapatillas-sport-ares-rioja",
+  "meta": [],
+  "real": [
+   "28",
+   "29",
+   "30",
+   "31",
+   "32",
+   "33",
+   "34"
+  ],
+  "stock": [
+   "28",
+   "33"
+  ],
+  "falta": [
+   "28",
+   "29",
+   "30",
+   "31",
+   "32",
+   "33",
+   "34"
+  ],
+  "sobra": [],
+  "nonnum": []
+ },
+ {
+  "h": "blanditos-by-crio-s-zapatillas-sport-ares-blanco",
+  "meta": [],
+  "real": [
+   "28",
+   "29",
+   "30",
+   "31",
+   "32",
+   "33",
+   "34"
+  ],
+  "stock": [
+   "29",
+   "30",
+   "32"
+  ],
+  "falta": [
+   "28",
+   "29",
+   "30",
+   "31",
+   "32",
+   "33",
+   "34"
+  ],
+  "sobra": [],
+  "nonnum": []
+ },
+ {
+  "h": "hi-tec-zapatillas-trekking-barefoot-figaro-hombre",
+  "meta": [
+   "41",
+   "42",
+   "43",
+   "44",
+   "45",
+   "46"
+  ],
+  "real": [
+   "41",
+   "42",
+   "43",
+   "44",
+   "45"
+  ],
+  "stock": [
+   "41",
+   "44"
+  ],
+  "falta": [],
+  "sobra": [
+   "46"
+  ],
+  "nonnum": []
+ },
+ {
+  "h": "zapatillas-deportivas-barefoot-adulto-blanditos-by-crio-s-delfin",
+  "meta": [
+   "26",
+   "27",
+   "28",
+   "29",
+   "30",
+   "31",
+   "32",
+   "33"
+  ],
+  "real": [
+   "37",
+   "38",
+   "39"
+  ],
+  "stock": [
+   "37",
+   "38"
+  ],
+  "falta": [
+   "37",
+   "38",
+   "39"
+  ],
+  "sobra": [
+   "26",
+   "27",
+   "28",
+   "29",
+   "30",
+   "31",
+   "32",
+   "33"
+  ],
+  "nonnum": []
+ },
+ {
+  "h": "zapatillas-de-casa-barefoot-oma-king",
+  "meta": [],
+  "real": [
+   "36",
+   "37",
+   "38",
+   "39",
+   "40",
+   "41",
+   "42",
+   "43",
+   "44",
+   "45",
+   "46"
+  ],
+  "stock": [
+   "36",
+   "38",
+   "46"
+  ],
+  "falta": [
+   "36",
+   "37",
+   "38",
+   "39",
+   "40",
+   "41",
+   "42",
+   "43",
+   "44",
+   "45",
+   "46"
+  ],
+  "sobra": [],
+  "nonnum": []
+ },
+ {
+  "h": "zapatillas-de-casa-barefoot-oma-king-forro-lana",
+  "meta": [],
+  "real": [
+   "36",
+   "37",
+   "38",
+   "39",
+   "40",
+   "41"
+  ],
+  "stock": [
+   "36"
+  ],
+  "falta": [
+   "36",
+   "37",
+   "38",
+   "39",
+   "40",
+   "41"
+  ],
+  "sobra": [],
+  "nonnum": []
+ },
+ {
+  "h": "flexinens-deportiva-barefoot-estampado-frutas-9000r",
+  "meta": [
+   "24",
+   "25",
+   "26",
+   "27",
+   "28",
+   "29"
+  ],
+  "real": [
+   "25",
+   "26",
+   "27",
+   "28",
+   "29",
+   "30"
+  ],
+  "stock": [
+   "26",
+   "29",
+   "30"
+  ],
+  "falta": [
+   "30"
+  ],
+  "sobra": [
+   "24"
+  ],
+  "nonnum": []
+ },
+ {
+  "h": "zapatillas-deportivas-barefoot-blanditos-by-crio-s-poseidon",
+  "meta": [],
+  "real": [
+   "34",
+   "35",
+   "36",
+   "37",
+   "38",
+   "39",
+   "40"
+  ],
+  "stock": [
+   "34",
+   "36",
+   "38",
+   "39",
+   "40"
+  ],
+  "falta": [
+   "34",
+   "35",
+   "36",
+   "37",
+   "38",
+   "39",
+   "40"
+  ],
+  "sobra": [],
+  "nonnum": []
+ },
+ {
+  "h": "zapatillas-barefoot-flexinens-celeste-piel-lavanda-nino",
+  "meta": [
+   "24",
+   "25",
+   "26",
+   "27",
+   "28",
+   "29"
+  ],
+  "real": [
+   "24",
+   "25",
+   "26",
+   "27",
+   "28",
+   "29",
+   "30",
+   "31",
+   "32",
+   "33",
+   "34"
+  ],
+  "stock": [
+   "25",
+   "26",
+   "27",
+   "28",
+   "29",
+   "30",
+   "31",
+   "33",
+   "34"
+  ],
+  "falta": [
+   "30",
+   "31",
+   "32",
+   "33",
+   "34"
+  ],
+  "sobra": [],
+  "nonnum": []
+ },
+ {
+  "h": "zapatillas-barefoot-nino-victoria-oliver-lona",
+  "meta": [
+   "27",
+   "28",
+   "29",
+   "31",
+   "32",
+   "33",
+   "34"
+  ],
+  "real": [
+   "27",
+   "28",
+   "29",
+   "30",
+   "31",
+   "32",
+   "33",
+   "34"
+  ],
+  "stock": [
+   "28",
+   "29",
+   "30",
+   "31",
+   "32",
+   "33",
+   "34"
+  ],
+  "falta": [
+   "30"
+  ],
+  "sobra": [],
+  "nonnum": []
+ },
+ {
+  "h": "cangrejeras-barefoot-blanditos-olimpo-verde",
+  "meta": [
+   "26",
+   "27",
+   "28",
+   "29",
+   "30",
+   "31",
+   "32",
+   "33",
+   "34",
+   "35",
+   "36",
+   "37",
+   "38",
+   "39"
+  ],
+  "real": [
+   "27",
+   "28",
+   "29",
+   "30",
+   "31",
+   "32",
+   "33",
+   "34",
+   "35",
+   "36",
+   "37",
+   "38",
+   "39"
+  ],
+  "stock": [
+   "27",
+   "29",
+   "30",
+   "31",
+   "32",
+   "35",
+   "38"
+  ],
+  "falta": [],
+  "sobra": [
+   "26"
+  ],
+  "nonnum": []
+ },
+ {
+  "h": "plantillas-transicion-barefoot-coimbra",
+  "meta": [],
+  "real": [
+   "37",
+   "39",
+   "41",
+   "43"
+  ],
+  "stock": [
+   "37",
+   "39",
+   "41",
+   "43"
+  ],
+  "falta": [
+   "37",
+   "39",
+   "41",
+   "43"
+  ],
+  "sobra": [],
+  "nonnum": []
+ },
+ {
+  "h": "zapato-salon-barefoot-negro-flexinens-cebra",
+  "meta": [
+   "37",
+   "38",
+   "39",
+   "40",
+   "41"
+  ],
+  "real": [
+   "37",
+   "38",
+   "39",
+   "40",
+   "41",
+   "42",
+   "43"
+  ],
+  "stock": [
+   "37",
+   "38",
+   "39",
+   "40",
+   "42",
+   "43"
+  ],
+  "falta": [
+   "42",
+   "43"
+  ],
+  "sobra": [],
+  "nonnum": []
+ },
+ {
+  "h": "joma-horizon-negro-zapatillas-barefoot-infantiles",
+  "meta": [],
+  "real": [
+   "27",
+   "28",
+   "29",
+   "30",
+   "31",
+   "32",
+   "33",
+   "34"
+  ],
+  "stock": [
+   "29"
+  ],
+  "falta": [
+   "27",
+   "28",
+   "29",
+   "30",
+   "31",
+   "32",
+   "33",
+   "34"
+  ],
+  "sobra": [],
+  "nonnum": []
+ },
+ {
+  "h": "zapatillas-futbol-barefoot-junior-joma-gol-multitaco",
+  "meta": [],
+  "real": [
+   "27",
+   "28",
+   "29",
+   "30",
+   "31",
+   "32",
+   "33",
+   "34"
+  ],
+  "stock": [
+   "29"
+  ],
+  "falta": [
+   "27",
+   "28",
+   "29",
+   "30",
+   "31",
+   "32",
+   "33",
+   "34"
+  ],
+  "sobra": [],
+  "nonnum": []
+ },
+ {
+  "h": "zapatillas-barefoot-nino-joma-degass",
+  "meta": [],
+  "real": [
+   "27",
+   "28",
+   "29",
+   "30",
+   "31",
+   "32",
+   "33",
+   "34"
+  ],
+  "stock": [
+   "27",
+   "29",
+   "30",
+   "31",
+   "32"
+  ],
+  "falta": [
+   "27",
+   "28",
+   "29",
+   "30",
+   "31",
+   "32",
+   "33",
+   "34"
+  ],
+  "sobra": [],
+  "nonnum": []
+ },
+ {
+  "h": "zapatillas-barefoot-anteo-veganas-azul-marino",
+  "meta": [
+   "22",
+   "23",
+   "24",
+   "25",
+   "26",
+   "27"
+  ],
+  "real": [
+   "28",
+   "29",
+   "31",
+   "32",
+   "33",
+   "34",
+   "35"
+  ],
+  "stock": [
+   "28",
+   "29",
+   "31",
+   "32",
+   "33",
+   "35"
+  ],
+  "falta": [
+   "28",
+   "29",
+   "31",
+   "32",
+   "33",
+   "34",
+   "35"
+  ],
+  "sobra": [
+   "22",
+   "23",
+   "24",
+   "25",
+   "26",
+   "27"
+  ],
+  "nonnum": []
+ },
+ {
+  "h": "zapatillas-barefoot-bebe-joma-cr111-cristina-pedroche-rosa",
+  "meta": [],
+  "real": [
+   "20",
+   "21",
+   "22",
+   "23",
+   "24",
+   "25",
+   "26"
+  ],
+  "stock": [
+   "20",
+   "23",
+   "24",
+   "25"
+  ],
+  "falta": [
+   "20",
+   "21",
+   "22",
+   "23",
+   "24",
+   "25",
+   "26"
+  ],
+  "sobra": [],
+  "nonnum": []
+ },
+ {
+  "h": "zapatillas-barefoot-futbol-sala-infantil-joma-top-flex",
+  "meta": [],
+  "real": [
+   "27",
+   "28",
+   "29",
+   "30",
+   "31",
+   "32",
+   "33",
+   "34"
+  ],
+  "stock": [
+   "29",
+   "30",
+   "31",
+   "32"
+  ],
+  "falta": [
+   "27",
+   "28",
+   "29",
+   "30",
+   "31",
+   "32",
+   "33",
+   "34"
+  ],
+  "sobra": [],
+  "nonnum": []
+ },
+ {
+  "h": "mustang-free-aria-barefoot-mujer-beig",
+  "meta": [
+   "36",
+   "37",
+   "38",
+   "39",
+   "40"
+  ],
+  "real": [
+   "37",
+   "38",
+   "39",
+   "40",
+   "41",
+   "42"
+  ],
+  "stock": [
+   "38",
+   "39",
+   "40",
+   "42"
+  ],
+  "falta": [
+   "41",
+   "42"
+  ],
+  "sobra": [
+   "36"
+  ],
+  "nonnum": []
+ },
+ {
+  "h": "mustang-free-aria-barefoot-mujer-gris",
+  "meta": [
+   "36",
+   "37",
+   "38",
+   "39",
+   "40"
+  ],
+  "real": [
+   "37",
+   "38",
+   "39",
+   "40",
+   "41",
+   "42"
+  ],
+  "stock": [
+   "37",
+   "38",
+   "39",
+   "40",
+   "41",
+   "42"
+  ],
+  "falta": [
+   "41",
+   "42"
+  ],
+  "sobra": [
+   "36"
+  ],
+  "nonnum": []
+ },
+ {
+  "h": "bobux-xplorer-go-barefoot-primeros-pasos",
+  "meta": [],
+  "real": [
+   "18",
+   "19",
+   "20",
+   "21"
+  ],
+  "stock": [
+   "18",
+   "19",
+   "21"
+  ],
+  "falta": [
+   "18",
+   "19",
+   "20",
+   "21"
+  ],
+  "sobra": [],
+  "nonnum": []
+ },
+ {
+  "h": "botas-barefoot-mujer-coqueflex-noria-black",
+  "meta": [
+   "37",
+   "38",
+   "39",
+   "40"
+  ],
+  "real": [
+   "37",
+   "38",
+   "39",
+   "40",
+   "41"
+  ],
+  "stock": [
+   "38",
+   "39",
+   "41"
+  ],
+  "falta": [
+   "41"
+  ],
+  "sobra": [],
+  "nonnum": []
+ },
+ {
+  "h": "botin-barefoot-mujer-vivant-v2759-serraje-camel",
+  "meta": [
+   "37",
+   "38",
+   "39",
+   "40",
+   "41",
+   "42"
+  ],
+  "real": [
+   "37",
+   "38",
+   "39",
+   "40",
+   "41"
+  ],
+  "stock": [
+   "37",
+   "38",
+   "39",
+   "40",
+   "41"
+  ],
+  "falta": [],
+  "sobra": [
+   "42"
+  ],
+  "nonnum": []
+ },
+ {
+  "h": "botin-barefoot-mujer-coqueflex-noa-vino",
+  "meta": [
+   "37",
+   "38",
+   "39",
+   "40"
+  ],
+  "real": [
+   "37",
+   "38",
+   "39",
+   "40",
+   "41"
+  ],
+  "stock": [
+   "37",
+   "38",
+   "39",
+   "40",
+   "41"
+  ],
+  "falta": [
+   "41"
+  ],
+  "sobra": [],
+  "nonnum": []
+ }
+]
